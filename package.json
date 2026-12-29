@@ -1,0 +1,39 @@
+{
+  "name": "tandem-tmLanguage",
+  "displayName": "Tandem",
+  "description": "TextMate grammar for the Tandem programming language (.tdm)",
+  "version": "1.0.0",
+  "publisher": "ArtificialXDev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ArtificialXDev/tandem-tmLanguage.git"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "tandem",
+        "aliases": [
+          "Tandem",
+          "tdm"
+        ],
+        "extensions": [
+          ".tdm"
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "tandem",
+        "scopeName": "source.tandem",
+        "path": "./syntaxes/tandem.tmLanguage.json"
+      }
+    ]
+  }
+}
